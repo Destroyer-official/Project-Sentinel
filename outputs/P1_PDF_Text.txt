@@ -1,0 +1,7 @@
+EXECUTIVE SUMMARY:
+
+On 1 Oct 2025 UIDAI waived the ₹125 biometric update fee for children aged 5–17. Using district-level monthly data (Jan–Dec 2025), our audit evaluates whether this 100% price reduction translated into proportional increases in biometric updates. We identify 523 districts where update volumes stagnated or declined despite the waiver. Estimated annual updates lost (district-level, strict failures): 2,126,957.
+
+METHOD (SHORT):
+
+Method (short): Monthly aggregation at district × month. Baseline: Jan–Sep 2025; Waiver: Oct–Dec 2025. Policy Elasticity Score (PES) = ((μ_waiver − μ_baseline) / (μ_baseline + 1)) × 100. Classification uses two gates: (1) Econometric ITS test (HAC robust SE + FDR correction) and (2) Magnitude gate (PES ≤ −5%). Underpowered districts (insufficient months) are labeled separately.

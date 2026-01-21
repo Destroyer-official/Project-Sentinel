@@ -1,0 +1,9 @@
+{
+  "strict_failure_districts": 801,
+  "estimated_annual_updates_lost": 7121325,
+  "highest_state": {
+    "state": "Dadra And Nagar Haveli",
+    "rate": 100.0
+  },
+  "mode_detected": "daily"
+}

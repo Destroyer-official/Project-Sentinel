@@ -1,0 +1,8 @@
+{
+  "mode": "snapshot",
+  "total_months": 10,
+  "strict_surges_count": 309,
+  "strict_backlogs_count": 60,
+  "surge_threshold_used": 5.8123506917785885,
+  "peak_bpr": 1026.4615384615386
+}
